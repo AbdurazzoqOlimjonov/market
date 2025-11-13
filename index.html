@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahsulot Sahifasi</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="left-column">
+            <div class="thumbnails">
+                <img class="thumb active" src="images/t-shirt-1.png" alt="Thumbnail 1" width="152" height="167"
+                    data-src="https://via.placeholder.com/600x720/5B6047/333?text=ONE+LIFE">
+
+                <img class="thumb" src="images/t-shirt-2.png" alt="Thumbnail 2" width="152" height="167"
+                    data-src="https://via.placeholder.com/600x720/5B6047/EEE?text=Back+View">
+
+                <img class="thumb" src="images/t-shirt-3.png" alt="Thumbnail 3" width="152" height="167"
+                    data-src="https://via.placeholder.com/600x720/5B6047/333?text=Model+View">
+            </div>
+            <div class="main-image-box">
+                <img id="main-image" src="images/big-t-shirt.png" alt="Main product image" width="444" height="530">
+            </div>
+        </div>
+
+        <div class="right-column">
+            <h1 class="product-title">ONE LIFE GRAPHIC T-SHIRT</h1>
+
+            <div class="rating">
+                <img src="images/starts.png" alt="">
+            </div>
+
+            <div class="price">
+                <img src="images/price.png" alt="" width="176" height="43">
+                <span class="discount">-40%</span>
+            </div>
+
+            <p class="description">
+                This graphic t-shirt which is perfect for any occasion. Crafted from a soft and
+                breathable fabric, it offers superior comfort and style.
+            </p>
+
+            <div class="options">
+                <div class="colors">
+                    <label>Select Colors</label>
+                    <div class="color-list">
+                        <span class="color-dot active" style="background-color: #5B6047;"></span>
+                        <span class="color-dot" style="background-color: #3B5B5C;"></span>
+                        <span class="color-dot" style="background-color: #3A4466;"></span>
+                    </div>
+                </div>
+
+                <div class="sizes">
+                    <label>Choose Size</label>
+                    <div class="size-list">
+                        <button class="size-box" type="button">Small</button>
+                        <button class="size-box" type="button">Medium</button>
+                        <button class="size-box active" type="button">Large</button>
+                        <button class="size-box" type="button">X-Large</button>
+                    </div>
+                </div>
+              <div class="line"></div>
+            </div>
+
+            <div class="actions">
+                <div class="quantity">
+                    <button type="button" id="qty-minus">-</button>
+                    <input type="text" id="qty-input" value="1" readonly>
+                    <button type="button" id="qty-plus">+</button>
+                </div>
+                <button class="cart-button" type="submit">Add To Cart</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="js/run.js"></script>
+</body>
+</html>
