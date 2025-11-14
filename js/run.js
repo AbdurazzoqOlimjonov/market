@@ -1,4 +1,3 @@
-// --- 1. Rasm Galereyasi ---
 var mainImage = document.getElementById('main-image');
 var thumbnails = document.querySelectorAll('.thumb');
 
